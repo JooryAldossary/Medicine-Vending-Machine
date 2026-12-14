@@ -10,7 +10,6 @@ The project represents a medicine vending machine using finite automata, includi
 - [NFA model](automata_NFA.json)
 - [Epsilon-NFA model](Automata_Epsilon-NFA.json)
 - [Project report](CS%20422%20%E2%80%93%20Language%20Theory%20and%20Finite%20Automata.pdf)
-- [Project overview](Read%20Me.jpeg)
 
 ## Contributors
 
