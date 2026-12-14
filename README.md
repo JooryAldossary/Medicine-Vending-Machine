@@ -15,6 +15,6 @@ The project represents a medicine vending machine using finite automata, includi
 
 Developed collaboratively as part of the Language Theory and Finite Automata course at Imam Abdulrahman Bin Faisal University.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Ameera Alrashdi
 - Nada Alnaser
