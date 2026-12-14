@@ -1,5 +1,9 @@
 # Medicine Vending Machine
 
+<p align="center">
+  <img src="Read%20Me.jpeg" alt="Medicine Vending Machine project cover" width="550">
+</p>
+
 A collaborative university project developed for CS 422 — Language Theory and Finite Automata at Imam Abdulrahman Bin Faisal University.
 
 The project represents a medicine vending machine using finite automata, including deterministic finite automata (DFA), nondeterministic finite automata (NFA), and epsilon-NFA.
