@@ -18,4 +18,4 @@ Developed collaboratively as part of the Language Theory and Finite Automata cou
 
 - Joory Ali Aldossary
 - Ameera Alrashdi
-- Nada Alnasser
+- Nada Alnaser
